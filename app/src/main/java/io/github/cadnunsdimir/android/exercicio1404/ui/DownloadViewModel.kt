@@ -2,12 +2,9 @@ package io.github.cadnunsdimir.android.exercicio1404.ui
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
-import androidx.lifecycle.application
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.compose.viewModel
-import io.github.cadnunsdimir.android.exercicio1404.app.DatabaseProvider
-import io.github.cadnunsdimir.android.exercicio1404.app.DownloadedFile
+import io.github.cadnunsdimir.android.exercicio1404.app.db.DatabaseProvider
+import io.github.cadnunsdimir.android.exercicio1404.app.db.DownloadedFile
 import io.github.cadnunsdimir.android.exercicio1404.app.file.ImageStoreManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.SharingStarted

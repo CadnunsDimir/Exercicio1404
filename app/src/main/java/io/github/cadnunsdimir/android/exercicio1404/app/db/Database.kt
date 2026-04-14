@@ -1,4 +1,4 @@
-package io.github.cadnunsdimir.android.exercicio1404.app
+package io.github.cadnunsdimir.android.exercicio1404.app.db
 
 import android.content.Context
 import androidx.room.Database
